@@ -1,0 +1,111 @@
+[
+  {
+    "id": "conv-001",
+    "messages": [
+      {"role": "user", "content": "Hi, I'm having trouble with my account. I can't seem to log in."},
+      {"role": "assistant", "content": "I'm sorry to hear you're having login issues. Can you tell me what error message you're seeing?"},
+      {"role": "user", "content": "It says 'Invalid credentials' but I'm sure my password is correct."},
+      {"role": "assistant", "content": "Let me help you reset your password. I'll send a reset link to your registered email. Please check your inbox and spam folder."}
+    ],
+    "topic": "account_access",
+    "resolved": true
+  },
+  {
+    "id": "conv-002",
+    "messages": [
+      {"role": "user", "content": "I was charged twice for my subscription this month"},
+      {"role": "assistant", "content": "I apologize for the duplicate charge. Let me look into your account right away."},
+      {"role": "user", "content": "Yes please, I need this resolved urgently"},
+      {"role": "assistant", "content": "I can confirm there was a duplicate charge. I've initiated a refund which will appear in 3-5 business days."}
+    ],
+    "topic": "billing",
+    "resolved": true
+  },
+  {
+    "id": "conv-003",
+    "messages": [
+      {"role": "user", "content": "How do I export my data to CSV?"},
+      {"role": "assistant", "content": "You can export your data by going to Settings > Data > Export. Choose CSV format and click Download."},
+      {"role": "user", "content": "Found it, thanks!"}
+    ],
+    "topic": "how_to",
+    "resolved": true
+  },
+  {
+    "id": "conv-004",
+    "messages": [
+      {"role": "user", "content": "The app keeps crashing on my Android phone"},
+      {"role": "assistant", "content": "I'm sorry about the crashes. What Android version are you using?"},
+      {"role": "user", "content": "Android 14 on a Pixel 8"},
+      {"role": "assistant", "content": "We're aware of an issue with Android 14 and are working on a fix. As a workaround, please try clearing the app cache."}
+    ],
+    "topic": "bug_report",
+    "resolved": false
+  },
+  {
+    "id": "conv-005",
+    "messages": [
+      {"role": "user", "content": "I'd like to request a feature: dark mode for the dashboard"},
+      {"role": "assistant", "content": "Thank you for the suggestion! Dark mode is on our roadmap."},
+      {"role": "user", "content": "Great! Any ETA?"},
+      {"role": "assistant", "content": "We're planning to release it in Q2. I'll add your email to be notified when it's available."}
+    ],
+    "topic": "feature_request",
+    "resolved": true
+  },
+  {
+    "id": "conv-006",
+    "messages": [
+      {"role": "user", "content": "I need help setting up the API integration"},
+      {"role": "assistant", "content": "I'd be happy to help with the API setup. Are you using REST or GraphQL?"},
+      {"role": "user", "content": "REST API. I'm getting 401 errors."},
+      {"role": "assistant", "content": "A 401 error indicates an authentication issue. Make sure you're including the API key in the Authorization header as 'Bearer YOUR_API_KEY'."}
+    ],
+    "topic": "technical_support",
+    "resolved": true
+  },
+  {
+    "id": "conv-007",
+    "messages": [
+      {"role": "user", "content": "Can I upgrade my plan mid-cycle?"},
+      {"role": "assistant", "content": "Yes, you can upgrade anytime. The price difference will be prorated for the remaining days in your billing cycle."},
+      {"role": "user", "content": "Perfect, I'd like to upgrade to Enterprise please"},
+      {"role": "assistant", "content": "I've processed your upgrade to Enterprise. Your new features are now active!"}
+    ],
+    "topic": "account_management",
+    "resolved": true
+  },
+  {
+    "id": "conv-008",
+    "messages": [
+      {"role": "user", "content": "My team member can't access the shared workspace"},
+      {"role": "assistant", "content": "Let me help troubleshoot the access issue. Has the team member accepted the invitation email?"},
+      {"role": "user", "content": "They said they didn't receive any email"},
+      {"role": "assistant", "content": "I'll resend the invitation. Please have them check their spam folder as well."}
+    ],
+    "topic": "access_management",
+    "resolved": true
+  },
+  {
+    "id": "conv-009",
+    "messages": [
+      {"role": "user", "content": "The reports are showing incorrect data"},
+      {"role": "assistant", "content": "I apologize for any data discrepancies. Can you tell me which specific report and time period you're looking at?"},
+      {"role": "user", "content": "The monthly sales report for November shows zero when we definitely had sales"},
+      {"role": "assistant", "content": "I see the issue - there was a data sync delay. I've manually triggered a refresh and the correct numbers should appear within the hour."}
+    ],
+    "topic": "bug_report",
+    "resolved": true
+  },
+  {
+    "id": "conv-010",
+    "messages": [
+      {"role": "user", "content": "I want to cancel my subscription"},
+      {"role": "assistant", "content": "I'm sorry to hear you want to cancel. May I ask what prompted this decision?"},
+      {"role": "user", "content": "It's too expensive for what we need"},
+      {"role": "assistant", "content": "I understand budget concerns. We have a more affordable Starter plan that might work for you. Would you like to hear about it before canceling?"}
+    ],
+    "topic": "cancellation",
+    "resolved": false
+  }
+]

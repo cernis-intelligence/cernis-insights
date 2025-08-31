@@ -1,0 +1,62 @@
+# Example cernis-insights configuration
+# Copy to cernis.yaml and customize
+
+# Processing settings
+batch_size: 50
+max_concurrent: 10
+retry_attempts: 3
+
+# Summarization (uses structured outputs with Pydantic models)
+summarizer:
+  provider: openai  # openai | anthropic | ollama
+  model: gpt-4o-mini
+  max_tokens: 1024
+  # Custom prompt (optional)
+  # prompt: |
+  #   Analyze this interaction and extract:
+  #   - intent: What was the user trying to accomplish?
+  #   - outcome: success | partial | failure
+  #   - topic: Main subject
+
+# Embedding
+embedder:
+  provider: openai  # openai | local
+  model: text-embedding-3-small
+  batch_size: 100
+
+# Clustering
+clusterer:
+  algorithm: kmeans  # kmeans | hdbscan
+  n_clusters: 50     # For kmeans
+  min_cluster_size: 10  # For hdbscan
+  min_samples: 5
+
+# Privacy settings (regex-based PII stripping)
+privacy:
+  strip_pii: true
+  pii_types:
+    - email
+    - phone
+    - ssn
+    - credit_card
+    - ip_address
+    - api_key
+  min_cluster_size: 10
+  merge_small_clusters: true
+
+# Caching
+cache:
+  enabled: true
+  directory: ./.cernis_cache
+  ttl_seconds: 86400  # 24 hours
+
+# Checkpointing
+checkpoint:
+  enabled: true
+  directory: ./.cernis_checkpoints
+  save_interval: 500
+
+# Hierarchy settings
+hierarchy:
+  max_depth: 3
+  target_clusters_per_level: 10

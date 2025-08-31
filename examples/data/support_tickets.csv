@@ -1,0 +1,26 @@
+id,content,category,priority,channel
+TKT-001,"User cannot log in after password reset. Error message: 'Invalid credentials'. Tried clearing browser cache but issue persists.",authentication,high,email
+TKT-002,"Billing shows incorrect amount. Was charged $99 instead of the $49 promotional price that was advertised.",billing,medium,chat
+TKT-003,"Mobile app crashes immediately after opening on iPhone 15. iOS version 17.2. Reinstalling did not help.",bug,high,app
+TKT-004,"Request to export all account data for GDPR compliance. Need data within 30 days as per regulation.",compliance,medium,email
+TKT-005,"Feature request: Add dark mode to the web dashboard. Current white theme causes eye strain during night use.",feature_request,low,feedback
+TKT-006,"API rate limit exceeded but we're on Enterprise plan which should have unlimited calls. Please investigate.",api,high,email
+TKT-007,"Dashboard loading extremely slowly, taking over 30 seconds. Started happening after last week's update.",performance,medium,chat
+TKT-008,"Need help setting up SSO integration with Okta. Documentation is unclear about SAML configuration.",integration,medium,email
+TKT-009,"Accidentally deleted important project. Is there any way to recover it? It was deleted about 2 hours ago.",data_recovery,high,chat
+TKT-010,"Notification emails are going to spam folder. Have added to safe senders but still happening.",email_delivery,low,email
+TKT-011,"Cannot access shared workspace. Getting 'Permission denied' error even though I was invited by team admin.",permissions,medium,chat
+TKT-012,"Request to upgrade from Professional to Enterprise plan. Need quote for 50 users with annual billing.",sales,medium,email
+TKT-013,"Two-factor authentication not working. Authenticator app shows code but system rejects it as invalid.",authentication,high,chat
+TKT-014,"File upload failing for documents larger than 10MB. Error says 'Upload failed' with no additional details.",bug,medium,app
+TKT-015,"Feature request: Add Slack integration for real-time notifications when tasks are completed.",feature_request,low,feedback
+TKT-016,"Webhook payloads not being delivered to our endpoint. Confirmed endpoint is accessible. Need debugging help.",api,high,email
+TKT-017,"Search function returns no results even when searching for exact document titles that exist.",bug,medium,chat
+TKT-018,"Need invoice for last 6 months for expense reporting. Current invoice download only shows last month.",billing,low,email
+TKT-019,"Mobile app notifications not appearing on Android 14. Notification permissions are enabled in settings.",bug,medium,app
+TKT-020,"Request to add custom branding (logo and colors) to the workspace. Is this available on our plan?",feature_request,low,chat
+TKT-021,"User accidentally shared confidential document externally. Need to revoke access immediately.",security,critical,phone
+TKT-022,"Reports are showing data from wrong timezone. User is in PST but data shows UTC timestamps.",bug,low,email
+TKT-023,"Cannot connect to Google Drive integration. OAuth flow fails with 'access_denied' error.",integration,medium,chat
+TKT-024,"Account was charged after cancellation. Cancelled 3 days ago but still received charge today.",billing,high,email
+TKT-025,"Feature request: Add keyboard shortcuts for common actions like save, new item, and search.",feature_request,low,feedback

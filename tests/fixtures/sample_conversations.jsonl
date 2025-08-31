@@ -1,0 +1,15 @@
+{"id": "conv-001", "content": "User asked about billing issues with their monthly subscription. Agent resolved by applying a promotional discount.", "metadata": {"source": "support", "channel": "chat"}}
+{"id": "conv-002", "content": "Customer reported a bug in the mobile app where the login button was unresponsive on iOS devices.", "metadata": {"source": "support", "channel": "email"}}
+{"id": "conv-003", "content": "User requested help with exporting their account data to CSV format for compliance purposes.", "metadata": {"source": "support", "channel": "chat"}}
+{"id": "conv-004", "content": "Support ticket about password reset email not arriving. Agent verified email was in spam folder.", "metadata": {"source": "support", "channel": "email"}}
+{"id": "conv-005", "content": "Feature request for dark mode in the web application. User mentioned eye strain during evening use.", "metadata": {"source": "feedback", "channel": "form"}}
+{"id": "conv-006", "content": "User complained about slow loading times on the dashboard. Identified issue with large data queries.", "metadata": {"source": "support", "channel": "chat"}}
+{"id": "conv-007", "content": "Customer asked about upgrading their subscription plan. Agent explained the Enterprise tier benefits.", "metadata": {"source": "sales", "channel": "call"}}
+{"id": "conv-008", "content": "Bug report: Search function returns no results when using special characters in the query.", "metadata": {"source": "support", "channel": "email"}}
+{"id": "conv-009", "content": "User requested API access for their developer team. Provided documentation and API key.", "metadata": {"source": "support", "channel": "chat"}}
+{"id": "conv-010", "content": "Feedback about confusing navigation in the settings menu. User couldn't find notification preferences.", "metadata": {"source": "feedback", "channel": "form"}}
+{"id": "conv-011", "content": "Customer reported being charged twice for their annual subscription. Refund issued.", "metadata": {"source": "billing", "channel": "email"}}
+{"id": "conv-012", "content": "Question about data retention policies and GDPR compliance for European customers.", "metadata": {"source": "support", "channel": "chat"}}
+{"id": "conv-013", "content": "User requested integration with Slack for notifications. Feature added to roadmap.", "metadata": {"source": "feedback", "channel": "form"}}
+{"id": "conv-014", "content": "Bug: File upload fails silently for files larger than 25MB. No error message displayed.", "metadata": {"source": "support", "channel": "email"}}
+{"id": "conv-015", "content": "Customer asked about SSO setup for their organization. Scheduled onboarding call.", "metadata": {"source": "sales", "channel": "chat"}}

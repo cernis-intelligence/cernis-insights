@@ -1,0 +1,109 @@
+{
+  "records": [
+    {
+      "id": "TKT-001",
+      "content": "User cannot log in after password reset. Error message: 'Invalid credentials'. Tried clearing browser cache but issue persists.",
+      "category": "authentication",
+      "priority": "high",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-002",
+      "content": "Billing shows incorrect amount. Was charged $99 instead of the $49 promotional price that was advertised.",
+      "category": "billing",
+      "priority": "medium",
+      "channel": "chat"
+    },
+    {
+      "id": "TKT-003",
+      "content": "Mobile app crashes immediately after opening on iPhone 15. iOS version 17.2. Reinstalling did not help.",
+      "category": "bug",
+      "priority": "high",
+      "channel": "app"
+    },
+    {
+      "id": "TKT-004",
+      "content": "Request to export all account data for GDPR compliance. Need data within 30 days as per regulation.",
+      "category": "compliance",
+      "priority": "medium",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-005",
+      "content": "Feature request: Add dark mode to the web dashboard. Current white theme causes eye strain during night use.",
+      "category": "feature_request",
+      "priority": "low",
+      "channel": "feedback"
+    },
+    {
+      "id": "TKT-006",
+      "content": "API rate limit exceeded but we're on Enterprise plan which should have unlimited calls. Please investigate.",
+      "category": "api",
+      "priority": "high",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-007",
+      "content": "Dashboard loading extremely slowly, taking over 30 seconds. Started happening after last week's update.",
+      "category": "performance",
+      "priority": "medium",
+      "channel": "chat"
+    },
+    {
+      "id": "TKT-008",
+      "content": "Need help setting up SSO integration with Okta. Documentation is unclear about SAML configuration.",
+      "category": "integration",
+      "priority": "medium",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-009",
+      "content": "Accidentally deleted important project. Is there any way to recover it? It was deleted about 2 hours ago.",
+      "category": "data_recovery",
+      "priority": "high",
+      "channel": "chat"
+    },
+    {
+      "id": "TKT-010",
+      "content": "Notification emails are going to spam folder. Have added to safe senders but still happening.",
+      "category": "email_delivery",
+      "priority": "low",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-011",
+      "content": "Cannot access shared workspace. Getting 'Permission denied' error even though I was invited by team admin.",
+      "category": "permissions",
+      "priority": "medium",
+      "channel": "chat"
+    },
+    {
+      "id": "TKT-012",
+      "content": "Request to upgrade from Professional to Enterprise plan. Need quote for 50 users with annual billing.",
+      "category": "sales",
+      "priority": "medium",
+      "channel": "email"
+    },
+    {
+      "id": "TKT-013",
+      "content": "Two-factor authentication not working. Authenticator app shows code but system rejects it as invalid.",
+      "category": "authentication",
+      "priority": "high",
+      "channel": "chat"
+    },
+    {
+      "id": "TKT-014",
+      "content": "File upload failing for documents larger than 10MB. Error says 'Upload failed' with no additional details.",
+      "category": "bug",
+      "priority": "medium",
+      "channel": "app"
+    },
+    {
+      "id": "TKT-015",
+      "content": "Feature request: Add Slack integration for real-time notifications when tasks are completed.",
+      "category": "feature_request",
+      "priority": "low",
+      "channel": "feedback"
+    }
+  ]
+}
